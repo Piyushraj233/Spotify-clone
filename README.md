@@ -83,6 +83,8 @@ The project recreates the Spotify-inspired dark-themed music dashboard with:
 - Music player controls.
 - Modern dark interface.
 
+- ![image alt](https://github.com/Piyushraj233/Spotify-clone/blob/45ed8cd778c1ee192a6ab5331a4e8d748ebe77aa/Spotify-preview%20.png.png)
+
 
 📚 What I Learned
 
